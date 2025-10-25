@@ -75,10 +75,76 @@ For now, only Herb and Sweet Entity types have custom AI. Tameable Herb types ar
 <img width="209" height="367" alt="image" src="https://github.com/user-attachments/assets/a749a7ab-d7e9-458e-8cae-1ce755fa1d74" />
 4. Orange Elf
 <img width="209" height="295" alt="image" src="https://github.com/user-attachments/assets/008ea642-769d-4fb9-a50e-d9a272c416be" />
-
 5. Peach Elf
 <img width="225" height="369" alt="image" src="https://github.com/user-attachments/assets/3d9733db-98d9-4b5b-80c0-d3cbdabe52cf" />
 6. Pineapple Elf
 <img width="237" height="363" alt="image" src="https://github.com/user-attachments/assets/97045e10-347a-4268-94e4-462e49495157" />
+
+### Fruit Pugs
+
+* Tamed with a Gummy Apple
+* Do not spawn yet
+
+1. Lemon Pug
+<img width="281" height="281" alt="image" src="https://github.com/user-attachments/assets/c2e19743-cb1a-4918-85fc-7bd4475e7ff2" />
+2. Lime Pug
+<img width="273" height="273" alt="image" src="https://github.com/user-attachments/assets/68b130af-8458-4169-904b-d825d7068edb" />
+3. Mango Pug
+<img width="291" height="267" alt="image" src="https://github.com/user-attachments/assets/f8358798-9f0f-4bac-a1f0-d33f8eea438c" />
+4. Orange Pug
+<img width="275" height="275" alt="image" src="https://github.com/user-attachments/assets/152b1918-8a14-465f-a95c-7e07cd561bee" />
+5. Peach Pug
+<img width="259" height="269" alt="image" src="https://github.com/user-attachments/assets/5e7aa40b-42fd-4efb-b124-5ef50bb71147" />
+6. Pineapple Pug
+<img width="255" height="273" alt="image" src="https://github.com/user-attachments/assets/d6ba5eb2-21f6-480c-91b8-2032336b6e7e" />
+
+### Snapple
+
+* Tamed with a Gummy Apple
+* Found in the Apple Acres Biome
+
+<img width="715" height="491" alt="image" src="https://github.com/user-attachments/assets/fac93432-b24f-4490-ba4c-c33e1492204e" />
+
+### Jamster
+
+* Tamed with Sweet Berries
+* Found in the Blackberry Brambles, Blueberry Bluff, Raspberry Rise and Strawberry Strand Biomes
+
+1. Blackberry Jamster
+<img width="215" height="175" alt="image" src="https://github.com/user-attachments/assets/ac2c9e28-eebf-49a7-a6f8-4cfc37911622" />
+2. Blueberry Jamster
+<img width="183" height="163" alt="image" src="https://github.com/user-attachments/assets/5f4087f3-cdcf-4e29-9168-64d99cf7011e" />
+3. Raspberry Jamster
+<img width="171" height="159" alt="image" src="https://github.com/user-attachments/assets/804cdff0-9c5a-41c0-bb87-50d641448019" />
+4. Strawberry Jamster
+<img width="173" height="161" alt="image" src="https://github.com/user-attachments/assets/f44f71ba-f4f3-4e5c-b573-b4823ef0fb9a" />
+
+# Herb Entities (Herb Dimension)
+
+## Ambient Herb Entities
+
+### Candy Canefly
+
+* Drops Candy Canes every now and again
+* Found in the Peppermint Plains Biome
+
+<img width="263" height="199" alt="image" src="https://github.com/user-attachments/assets/6ac47b20-5165-43e7-be2c-d38b45d4b1ac" />
+
+### Humfly
+
+* Drops Humbugs every now and again
+* Found in the Mint Moor Biome
+
+<img width="171" height="213" alt="image" src="https://github.com/user-attachments/assets/7cdb8089-4e4a-4c6c-813d-0b9d358c518d" />
+
+### Cinnamoth
+
+* Drops Cinnamon every now and again
+* Found in the Cinnamon Craig Biome
+
+<img width="301" height="285" alt="image" src="https://github.com/user-attachments/assets/2aae3f1d-fe62-4f1c-ac91-213f3bb298b7" />
+
+
+
 
 
