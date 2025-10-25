@@ -37,3 +37,48 @@ For now, only Herb and Sweet Entity types have custom AI. Tameable Herb types ar
 * Found in the Strawberry Strand Biome.
 
 <img width="223" height="229" alt="image" src="https://github.com/user-attachments/assets/13336e8f-0ee4-4a44-ad10-d2dd198869d9" />
+
+### Duckana
+
+* Drops Gummy Bananas every now and again. 
+* Found in the Banana Bayou Biome.
+
+<img width="257" height="301" alt="image" src="https://github.com/user-attachments/assets/d87af5d3-c0d8-4adf-af81-a0d0c57c44ea" />
+
+### Happle
+
+* Drops Gummy Apples every now and again. 
+* Found in the Apple Acres Biome.
+
+<img width="225" height="211" alt="image" src="https://github.com/user-attachments/assets/6a9061c6-71dc-475f-bdde-53abff70bd77" />
+
+## Tameable Fruit Entities
+
+### Bunana
+
+* Tamed with a Gummy Banana
+* Found in the Banana Bayou Biome
+
+<img width="259" height="205" alt="image" src="https://github.com/user-attachments/assets/5a1f2965-1f90-4e63-ad5f-6d3a803ea759" />
+
+### Fruit Elves
+
+* Tamed with a Gummy Apple
+* Do not spawn yet
+* Will be altering textures in the future
+
+1. Lemon Elf
+<img width="233" height="355" alt="image" src="https://github.com/user-attachments/assets/b9742c76-60fa-4e90-9dbd-0739eadfd3c4" />
+2. Lime Elf
+<img width="237" height="363" alt="image" src="https://github.com/user-attachments/assets/df2cb133-4074-4fd5-9aac-c712f95d879b" />
+3. Mango Elf
+<img width="209" height="367" alt="image" src="https://github.com/user-attachments/assets/a749a7ab-d7e9-458e-8cae-1ce755fa1d74" />
+4. Orange Elf
+<img width="209" height="295" alt="image" src="https://github.com/user-attachments/assets/008ea642-769d-4fb9-a50e-d9a272c416be" />
+
+5. Peach Elf
+<img width="225" height="369" alt="image" src="https://github.com/user-attachments/assets/3d9733db-98d9-4b5b-80c0-d3cbdabe52cf" />
+6. Pineapple Elf
+<img width="237" height="363" alt="image" src="https://github.com/user-attachments/assets/97045e10-347a-4268-94e4-462e49495157" />
+
+
