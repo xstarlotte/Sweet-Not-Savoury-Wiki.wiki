@@ -173,7 +173,140 @@ For now, only Herb and Sweet Entity types have custom AI. Tameable Herb types ar
 
 <img width="301" height="285" alt="image" src="https://github.com/user-attachments/assets/2aae3f1d-fe62-4f1c-ac91-213f3bb298b7" />
 
+### Cinnamanta Ray
+
+* Found underwater in the Cinnamon Craig Biome
+
+<img width="563" height="353" alt="image" src="https://github.com/user-attachments/assets/4aed7949-56f2-4054-8e13-61c2634b7352" />
+
+### Mintow
+
+* Found underwater in the Mint Moor Biome
+
+<img width="239" height="219" alt="image" src="https://github.com/user-attachments/assets/da4e28aa-e808-43a9-a379-436e633ce308" />
+
+## Tameable Herb Entities
+
+Herb Entities lifesteal for both you and them when they attack. This effect is not stackable, but the effect is refreshable.
+
+### Candy Cane Cat
+
+* Tamed with a Candy Cane
+* Found in the Peppermint Plains Biome
+
+<img width="345" height="271" alt="image" src="https://github.com/user-attachments/assets/f8995d29-5a66-44c3-bd98-ea9df81d3eef" />
+
+### Candy Cane Tiger
+
+* Tamed with a Candy Cane
+* Found in the Peppermint Plains Biome
+
+<img width="633" height="419" alt="image" src="https://github.com/user-attachments/assets/3dc68fa5-cc7e-48af-b66c-3ad7782a6ddc" />
+
+### Cinnabun
+
+* Tamed with a Candy Cane
+* Found in the Cinnamon Craig Biome
+
+<img width="269" height="241" alt="image" src="https://github.com/user-attachments/assets/e273e0b1-d253-4e20-9259-689ec426360f" />
+
+### Cinnadile
+
+* Tamed with a Candy Cane
+* Found in the Cinnamon Craig Biome
+
+<img width="617" height="469" alt="image" src="https://github.com/user-attachments/assets/0c00d179-c91a-4190-a839-241951266ca3" />
+
+### Cinnaffin
+
+* Tamed with a Candy Cane
+* Found in the Cinnamon Craig Biome
+
+<img width="565" height="785" alt="image" src="https://github.com/user-attachments/assets/81e23a1e-6f14-4dd3-aded-843dc20b46ed" />
+
+### Humbull
+
+* Tamed with a Candy Cane
+* Found in the Mint Moor Biome
+
+<img width="571" height="767" alt="image" src="https://github.com/user-attachments/assets/d7698739-6fb4-4b0c-b98f-a1121c7a64d6" />
 
 
+### Humpug
+
+* Tamed with a Candy Cane
+* Found in the Mint Moor Biome
+
+<img width="259" height="247" alt="image" src="https://github.com/user-attachments/assets/439d83ed-c21a-40fe-9fac-d607a546002a" />
+
+### (Mint) Mink
+
+* Tamed with a Candy Cane
+* Found in the Mint Moor Biome
+
+<img width="347" height="263" alt="image" src="https://github.com/user-attachments/assets/91fd8774-e16c-4d85-9a66-7c432eda5490" />
+
+### Mintmunk
+
+* Tamed with a Candy Cane
+* Found in the Mint Moor Biome
+
+<img width="199" height="233" alt="image" src="https://github.com/user-attachments/assets/19f5e825-3e83-406f-b854-8b69d40d7359" />
+
+### Mynx
+
+* Tamed with a Candy Cane
+* Found in the Mint Moor Biome
+
+<img width="467" height="595" alt="image" src="https://github.com/user-attachments/assets/fc04d7be-a4fa-4955-80f0-1688bb37eb3f" />
+
+### Peppermint Twirl
+
+* Tamed with a Candy Cane
+* Found in the Peppermint Plains Biome
+
+<img width="187" height="229" alt="image" src="https://github.com/user-attachments/assets/6eec3041-5dc8-446d-9762-bba6138d66c5" />
+
+## Hostile Herb Entities
+
+### Peppermint Churl
+
+* Has a chance to drop Emeralds on death
+* Found in the Peppermint Plains Biome
+
+<img width="311" height="323" alt="image" src="https://github.com/user-attachments/assets/1d75c02a-c441-40b3-a6ea-beb1252c6275" />
+
+### Candy Cane Crook
+
+* Has a chance to drop Emeralds on death
+* Found in the Peppermint Plains Biome
+
+<img width="291" height="283" alt="image" src="https://github.com/user-attachments/assets/7bbed784-9f0a-4e1e-84f2-7b3c0e46cf5a" />
+<img width="275" height="271" alt="image" src="https://github.com/user-attachments/assets/e96262d9-d1e4-4b29-b7a5-878e9293026b" />
+
+### Humbug
+
+* Has a chance to drop Emeralds on death
+* Found in the Mint Moor Biome
+
+<img width="417" height="295" alt="image" src="https://github.com/user-attachments/assets/4fdce6f8-8551-4fe8-9d32-36fc9ca41d8b" />
+
+### Mint Imperial
+
+* Has a chance to drop Emeralds on death
+* Found in the Mint Moor Biome
+
+<img width="371" height="483" alt="image" src="https://github.com/user-attachments/assets/621175e9-8f44-4604-98ad-3166b61ba632" />
+<img width="337" height="457" alt="image" src="https://github.com/user-attachments/assets/3f7092cc-cb90-406d-aaf3-83cd8866484d" />
+<img width="351" height="431" alt="image" src="https://github.com/user-attachments/assets/1f374b86-2594-40d9-9086-0ec237a2aefe" />
+<img width="373" height="481" alt="image" src="https://github.com/user-attachments/assets/628edb83-a614-4710-8c1c-6e136bd63a31" />
+
+### Candy Cane Cerberus
+
+* Don't worry, it doesn't spawn yet :)
+* You probably can't kill it anyway, but feel free to try
+* In need of a massive re-texture - this was made yeeeaaaaaaars ago and never got to make it into the older versions of the mod.
+
+<img width="793" height="741" alt="image" src="https://github.com/user-attachments/assets/3e621dd4-e1e2-4d8a-ba3e-b0461b8223c5" />
 
 
