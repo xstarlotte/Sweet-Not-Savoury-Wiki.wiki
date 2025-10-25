@@ -309,4 +309,112 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 
 <img width="793" height="741" alt="image" src="https://github.com/user-attachments/assets/3e621dd4-e1e2-4d8a-ba3e-b0461b8223c5" />
 
+# Ice Cream Entities (Ice Cream Dimension)
 
+##
+
+Ambient Ice Cream Entities
+
+### Ice Cream Cow
+
+1. Blackberry Ice Cream Cow
+
+<img width="525" height="599" alt="image" src="https://github.com/user-attachments/assets/3c4feec1-989a-4cbc-9530-3d01491a4d73" />
+
+2. Blueberry Ice Cream Cow
+
+<img width="513" height="593" alt="image" src="https://github.com/user-attachments/assets/92781b84-b753-4c43-a84b-fd89097459a5" />
+
+3. Chocolate Ice Cream Cow
+
+<img width="525" height="593" alt="image" src="https://github.com/user-attachments/assets/9414b7ee-360f-4f8d-a149-3df7bc45b5a4" />
+
+4. Lemon Ice Cream Cow
+
+<img width="521" height="599" alt="image" src="https://github.com/user-attachments/assets/57d1d4a4-b58e-4711-a1c8-05fd9bc4c5ca" />
+
+5. Mango Ice Cream Cow
+
+<img width="511" height="619" alt="image" src="https://github.com/user-attachments/assets/9d492b7c-4417-4aec-8d1c-9d18b628aecf" />
+
+6. Orange Ice Cream Cow
+
+<img width="529" height="619" alt="image" src="https://github.com/user-attachments/assets/e27a2132-206b-4fb2-a2d2-50cab0007bb6" />
+
+7. Peach Ice Cream Cow
+
+<img width="535" height="619" alt="image" src="https://github.com/user-attachments/assets/6f8ca548-a208-4cf7-a875-696e19e3e067" />
+
+8. Pineapple Ice Cream Cow
+
+<img width="529" height="615" alt="image" src="https://github.com/user-attachments/assets/56f936b9-540a-4c94-a729-69f3820cb175" />
+
+9. Raspberry Ice Cream Cow
+
+<img width="529" height="627" alt="image" src="https://github.com/user-attachments/assets/b64064f1-1524-4e7a-8bc9-9984ef7e73cb" />
+
+10. Strawberry Ice Cream Cow
+
+<img width="539" height="597" alt="image" src="https://github.com/user-attachments/assets/96738e71-40a4-4fdc-93a7-2d570fbfe6dd" />
+
+11. Toffee Ice Cream Cow
+
+<img width="533" height="613" alt="image" src="https://github.com/user-attachments/assets/2c8a39be-afb5-4cc5-8d27-edfa146b0472" />
+
+12. Vanilla Ice Cream Cow
+
+<img width="531" height="621" alt="image" src="https://github.com/user-attachments/assets/7418c650-6a14-4cef-aa9d-c53505f51161" />
+
+### Ice Cream Fish
+
+1. Blackberry
+
+<img width="217" height="401" alt="image" src="https://github.com/user-attachments/assets/02af005e-3fa6-41ea-a824-451461892406" />
+
+2. Blueberry
+
+<img width="225" height="389" alt="image" src="https://github.com/user-attachments/assets/7dd6ced6-f30e-479a-8990-386563c53ce7" />
+
+3. Chocolate
+
+<img width="205" height="365" alt="image" src="https://github.com/user-attachments/assets/bf5df5ef-ac5a-4c1c-92b1-f6567487f1c6" />
+
+4. Lemon
+
+<img width="231" height="369" alt="image" src="https://github.com/user-attachments/assets/0bef5435-ccb5-4ef8-a36a-b850d1f83dbe" />
+
+5. Lime
+
+<img width="209" height="377" alt="image" src="https://github.com/user-attachments/assets/ebf2ee1d-e3fb-44a4-8087-4bbda861429c" />
+
+6. Mango
+
+<img width="237" height="373" alt="image" src="https://github.com/user-attachments/assets/ed2edea6-f142-41f4-9d01-d657ca8908fb" />
+
+7. Orange
+
+<img width="215" height="361" alt="image" src="https://github.com/user-attachments/assets/18fccd6e-a0dc-460f-bd71-594f533913b6" />
+
+8. Peach
+
+<img width="237" height="381" alt="image" src="https://github.com/user-attachments/assets/25251b29-cd08-46dc-bfe7-1c45d95430c6" />
+
+9. Pineapple
+
+<img width="271" height="389" alt="image" src="https://github.com/user-attachments/assets/aef5d393-a1a5-42f6-9800-5b2818d01d8c" />
+
+10. Raspberry 
+
+<img width="213" height="371" alt="image" src="https://github.com/user-attachments/assets/1278a089-9c1f-4225-94c1-a1f273c7329a" />
+
+11. Strawberry
+
+<img width="207" height="363" alt="image" src="https://github.com/user-attachments/assets/d2073f98-4d6e-4b04-b905-e70768278394" />
+
+12. Toffee
+
+<img width="231" height="369" alt="image" src="https://github.com/user-attachments/assets/642605c6-4e15-43c0-b971-308307ee0640" />
+
+13. Vanilla
+
+<img width="205" height="357" alt="image" src="https://github.com/user-attachments/assets/2942838b-878f-41c2-af7c-23d936839fb3" />
