@@ -6,7 +6,7 @@ The different types will give the Entities different stats, abilities and AI. Th
 
 For now, only Herb and Sweet Entity types have custom AI. Tameable Herb types are fully functional, Sweet types may change in the future.
 
-# Cake Entities ( Cake Dimension)
+# Cake Entities (Cake Dimension)
 
 ## Ambient Cake Entities
 
@@ -785,3 +785,105 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 * If in the Overworld, it will act like a Vanilla Dolphin and lead you to treasure, etc.
 
 <img width="775" height="461" alt="image" src="https://github.com/user-attachments/assets/56ac056b-5d52-4291-9196-f057348f893d" />
+
+### Gummy Fish
+
+* Found in the Candyfloss Clouds and Rainbow Ridge Biomes.
+
+1. Strawberry
+
+<img width="275" height="261" alt="image" src="https://github.com/user-attachments/assets/fd9920eb-f456-470f-800b-15d056dc8c60" />
+
+2. Raspberry
+
+<img width="227" height="197" alt="image" src="https://github.com/user-attachments/assets/53e749f9-fc40-44f2-b520-eed4de5eca8f" />
+
+3. Blueberry
+
+<img width="205" height="195" alt="image" src="https://github.com/user-attachments/assets/f71cc1a0-4311-46bf-b1d5-e8c10d8ec95a" />
+
+4. Blackberry
+
+<img width="263" height="255" alt="image" src="https://github.com/user-attachments/assets/c1869172-a6dc-4cbb-be60-921d9783028f" />
+
+5. Lemon
+
+<img width="243" height="225" alt="image" src="https://github.com/user-attachments/assets/c4551060-d570-4c1f-9f3d-949f705a945d" />
+
+6. Orange
+
+<img width="217" height="201" alt="image" src="https://github.com/user-attachments/assets/8b0e1e85-6406-4af6-aef5-4ea16264a230" />
+
+7. Mango
+
+<img width="225" height="219" alt="image" src="https://github.com/user-attachments/assets/d085fd7e-f1ed-4934-9638-984f035be232" />
+
+8. Peach
+
+<img width="235" height="227" alt="image" src="https://github.com/user-attachments/assets/66d49fec-f1fe-4a90-b036-8d43a9de4e7d" />
+
+9. Cola
+
+<img width="243" height="209" alt="image" src="https://github.com/user-attachments/assets/d0ff1a62-4d86-4db8-938e-aa8d522dac92" />
+
+10. Lime
+
+<img width="205" height="193" alt="image" src="https://github.com/user-attachments/assets/b199238c-e40d-4aac-9d74-0ddab4f8ddbd" />
+
+11. Pineapple
+
+<img width="231" height="223" alt="image" src="https://github.com/user-attachments/assets/27d3d606-790a-4a1a-89f2-fe04238ddb0a" />
+
+### Lace Snake
+
+* Sheds Gelatin every now and again.
+* Found in the Candyfloss Clouds and Rainbow Ridge Biomes.
+
+1. Strawberry
+
+<img width="1231" height="333" alt="image" src="https://github.com/user-attachments/assets/ddb9cbb4-007e-43f3-b54b-b862782f2b8d" />
+
+2. Cola
+
+<img width="1313" height="307" alt="image" src="https://github.com/user-attachments/assets/2990d694-03a9-49ab-b893-3c1bc75ee1a8" />
+
+### Marshmallow Sheep
+
+* Drops Marshmallows every now and again based on the Variant.
+* Found in the Candyfloss Clouds Biome.
+
+1. Vanilla
+
+<img width="453" height="311" alt="image" src="https://github.com/user-attachments/assets/39ad9b8a-912a-433f-8d69-fc0dfbe206a1" />
+
+2. Blackberry
+
+<img width="391" height="311" alt="image" src="https://github.com/user-attachments/assets/59a45dbe-0f0c-494b-8e34-f847d512131f" />
+
+3. Blueberry
+
+<img width="431" height="329" alt="image" src="https://github.com/user-attachments/assets/948c5708-2b38-4587-896e-cea96944d359" />
+
+4. Raspberry
+
+<img width="435" height="325" alt="image" src="https://github.com/user-attachments/assets/77b975ae-bab8-49a4-baea-23f962c7c200" />
+
+5. Strawberry
+
+<img width="389" height="285" alt="image" src="https://github.com/user-attachments/assets/ff96ddb2-e96e-4f84-9803-e4194c4ef750" />
+
+6. Chocolate
+
+<img width="397" height="305" alt="image" src="https://github.com/user-attachments/assets/28505865-13ce-487b-a31d-d085ce2183c2" />
+
+7. Mint
+
+<img width="379" height="289" alt="image" src="https://github.com/user-attachments/assets/4a75bcc5-2b84-441e-9696-78ad58ca0da7" />
+
+### Rainbow Strip Jellyfish
+
+* Found in the Rainbow Ridge Biome.
+* Drops Rainbow Strip on death.
+
+<img width="383" height="443" alt="image" src="https://github.com/user-attachments/assets/5c7ed73b-991a-4d51-9e4a-af417bdc62c6" />
+
