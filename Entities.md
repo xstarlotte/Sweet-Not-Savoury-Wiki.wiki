@@ -203,6 +203,14 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 
 <img width="633" height="419" alt="image" src="https://github.com/user-attachments/assets/3dc68fa5-cc7e-48af-b66c-3ad7782a6ddc" />
 
+### Candy Cane Zebra
+
+* Tamed with a Candy Cane
+* Found in the Peppermint Plains Biome
+* Rideable - Sneak + Right Click to Sit/Stand. Right Click to ride, Shift to dismount.
+
+<img width="859" height="789" alt="image" src="https://github.com/user-attachments/assets/5fc11526-350b-4e28-ac7b-f31964a8f665" />
+
 ### Cinnabun
 
 * Tamed with a Candy Cane
@@ -311,9 +319,7 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 
 # Ice Cream Entities (Ice Cream Dimension)
 
-##
-
-Ambient Ice Cream Entities
+## Ambient Ice Cream Entities
 
 ### Ice Cream Cow
 
@@ -418,3 +424,150 @@ Ambient Ice Cream Entities
 13. Vanilla
 
 <img width="205" height="357" alt="image" src="https://github.com/user-attachments/assets/2942838b-878f-41c2-af7c-23d936839fb3" />
+
+### Waffle Fish (& Mini)
+
+1. Blackberry
+<img width="203" height="191" alt="image" src="https://github.com/user-attachments/assets/6293c052-a35b-4bc5-b639-9840be0136e9" />
+
+2. Blueberry
+
+<img width="181" height="153" alt="image" src="https://github.com/user-attachments/assets/f71380ef-7380-4c9e-934e-ac54c2fec0b5" />
+
+3. Chocolate
+
+<img width="175" height="161" alt="image" src="https://github.com/user-attachments/assets/74c9b794-db66-4879-a264-1b6415e8f9ec" />
+
+4. Lemon
+
+<img width="257" height="217" alt="image" src="https://github.com/user-attachments/assets/feb6a763-ffad-4905-86e2-b0fab534164b" />
+
+5. Orange
+
+<img width="229" height="231" alt="image" src="https://github.com/user-attachments/assets/f61c8240-5655-4e2b-bb0e-712e162c65f5" />
+
+6. Peach
+
+<img width="209" height="201" alt="image" src="https://github.com/user-attachments/assets/94e95828-b099-4a9d-b144-622b317f36c8" />
+
+7. Raspberry
+
+<img width="237" height="209" alt="image" src="https://github.com/user-attachments/assets/8c63e314-0ba6-4ca8-be0c-0aed109a1238" />
+
+8. Strawberry
+
+<img width="233" height="195" alt="image" src="https://github.com/user-attachments/assets/5599f548-f1cb-42ec-a56c-54529679d624" />
+
+9. Toffee
+
+<img width="189" height="175" alt="image" src="https://github.com/user-attachments/assets/8ec997e4-aaac-413e-87fd-bfb90b57ad6c" />
+
+10. Vanilla
+
+<img width="215" height="171" alt="image" src="https://github.com/user-attachments/assets/c53fd9c1-6cb6-4731-bc6a-b3f0db7adc3a" />
+
+### Wafer Whale
+
+1. Regular
+
+<img width="991" height="453" alt="image" src="https://github.com/user-attachments/assets/f271e4e6-150f-4bfc-aba0-ef4e5a8f8a51" />
+
+2. Chocolate
+
+<img width="919" height="379" alt="image" src="https://github.com/user-attachments/assets/216a5db2-9f86-471c-b2d0-6d336b42cda9" />
+
+## Tameable Ice Cream Entities
+
+### Parfait Pixie
+
+*These are marked for a texture update
+
+1. Blackberry 
+
+<img width="279" height="293" alt="image" src="https://github.com/user-attachments/assets/f50372f4-13be-4a98-a52f-adbacb50a4b5" />
+
+2. Blueberry
+
+<img width="251" height="259" alt="image" src="https://github.com/user-attachments/assets/79a179db-a00e-4d74-8ae7-2d44e06a1278" />
+
+3. Chocolate
+
+<img width="229" height="263" alt="image" src="https://github.com/user-attachments/assets/5a9b6f98-f156-4eac-b5ce-6f653f5fe7a9" />
+
+4. Lemon
+
+<img width="245" height="229" alt="image" src="https://github.com/user-attachments/assets/999be43e-8abf-4401-9c33-a770eb8f5951" />
+
+5. Orange
+
+<img width="247" height="253" alt="image" src="https://github.com/user-attachments/assets/b18dd0b8-61e5-4d36-b0a8-ab522833d4ae" />
+
+6. Raspberry
+
+<img width="229" height="245" alt="image" src="https://github.com/user-attachments/assets/f1d81911-d94e-4eb3-b0d3-2ba352c1d3dd" />
+
+7. Strawberry
+
+<img width="229" height="245" alt="image" src="https://github.com/user-attachments/assets/26ef172a-e4a9-498c-936d-d1e7123647da" />
+
+8. Toffee
+
+<img width="231" height="229" alt="image" src="https://github.com/user-attachments/assets/175feca8-7335-461d-a955-3c92c020af88" />
+
+### Wafer Witch
+
+1. Blackberry
+
+<img width="515" height="651" alt="image" src="https://github.com/user-attachments/assets/79a08d05-f2ef-41a3-b0ea-8a542c3711b0" />
+
+2. Blueberry
+
+<img width="489" height="641" alt="image" src="https://github.com/user-attachments/assets/f5e33ba9-c2fd-45b3-9f68-f117a093ac71" />
+
+3. Chocolate
+
+<img width="457" height="653" alt="image" src="https://github.com/user-attachments/assets/d0fa3f61-9d7b-4461-82c7-6f9677f4dbd3" />
+
+4. Lemon
+
+<img width="463" height="683" alt="image" src="https://github.com/user-attachments/assets/c29019af-d4c5-4781-ae8a-1fb90eff54f9" />
+
+5. Lime
+
+<img width="483" height="687" alt="image" src="https://github.com/user-attachments/assets/c6c3c003-dc8f-4163-8a0c-f554bcd4ae81" />
+
+6. Mango
+
+<img width="539" height="685" alt="image" src="https://github.com/user-attachments/assets/a8558748-a5e3-42ed-9d87-d76d902e6641" />
+
+7. Orange
+
+<img width="463" height="707" alt="image" src="https://github.com/user-attachments/assets/09282f78-98e5-49c9-9334-8eeebc11f39f" />
+
+8. Peach 
+
+<img width="445" height="609" alt="image" src="https://github.com/user-attachments/assets/2a22b3df-7b23-430e-8f0b-c6e032210f48" />
+
+9. Pineapple
+
+<img width="527" height="651" alt="image" src="https://github.com/user-attachments/assets/7fd6113b-a7fc-4399-bac8-a4b8a1512133" />
+
+10. Raspberry
+
+<img width="493" height="665" alt="image" src="https://github.com/user-attachments/assets/b0ab3552-6690-482b-a638-36620dc1fe5b" />
+
+11. Strawberry
+
+<img width="515" height="671" alt="image" src="https://github.com/user-attachments/assets/329d8732-742e-4729-8a77-c9eca5fbfd4b" />
+
+12. Toffee
+
+<img width="401" height="509" alt="image" src="https://github.com/user-attachments/assets/4eb98011-bea7-4bd1-826d-519b40cb3045" />
+
+13. Vanilla
+
+<img width="435" height="593" alt="image" src="https://github.com/user-attachments/assets/8d93e646-f040-49fe-964c-2b746c1f4408" />
+
+14. White Chocolate
+
+<img width="493" height="677" alt="image" src="https://github.com/user-attachments/assets/98eb4bb8-6eda-48c6-b1b5-65eabbdcd1d1" />
