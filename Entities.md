@@ -6,6 +6,161 @@ The different types will give the Entities different stats, abilities and AI. Th
 
 For now, only Herb and Sweet Entity types have custom AI. Tameable Herb types are fully functional, Sweet types may change in the future.
 
+# Cake Entities ( Cake Dimension)
+
+## Ambient Cake Entities
+
+### Angel Cake Fish
+
+* Found in the Cake Canopy Biome.
+* Drops Angel Cake slice on death.
+
+<img width="301" height="241" alt="image" src="https://github.com/user-attachments/assets/9b83aace-5b4c-41d8-ba41-f5b2d6a89242" />
+
+### Pretzelfly
+
+* Drops Pretzel on death.
+* Leash it or Name it to prevent Despawning.
+* Found in the Pretzel Prairie Biome.
+
+1. Chocolate
+
+<img width="371" height="313" alt="image" src="https://github.com/user-attachments/assets/decfe855-88ad-4f45-91c9-9e723fcb4f51" />
+
+2. Dark Chocolate
+
+<img width="341" height="343" alt="image" src="https://github.com/user-attachments/assets/eb3c20b4-dc41-4309-b144-ec76b44325d4" />
+
+3. White Chocolate
+
+<img width="291" height="313" alt="image" src="https://github.com/user-attachments/assets/3a13d696-60aa-441e-a698-6caebdbc0a67" />
+
+4. Honey
+
+<img width="391" height="341" alt="image" src="https://github.com/user-attachments/assets/1a7d2cbe-49fc-4d45-bcf2-9ff0b69e5449" />
+
+5. Icing
+
+<img width="363" height="343" alt="image" src="https://github.com/user-attachments/assets/2daaf602-6578-414d-8b02-279a7bdc1748" />
+
+6. Rainbow Sprinkle
+
+<img width="349" height="323" alt="image" src="https://github.com/user-attachments/assets/5fcafb75-76e0-45c6-8849-3591a1839892" />
+
+7. Plain
+
+<img width="317" height="375" alt="image" src="https://github.com/user-attachments/assets/fce686c3-e332-44b2-af40-0b7c4d9165b7" />
+
+## Tameable Cake Entities
+
+### Cake Rabbit
+
+* Found in the Cake Canopy Biome.
+* Tamed with a Cake.
+* Breed with Candy Cane Sugar.
+
+1. Angel Cake
+
+<img width="427" height="473" alt="image" src="https://github.com/user-attachments/assets/1566ab49-7718-4c80-86a8-94418afad82f" />
+
+2. Banana Bread
+
+<img width="465" height="459" alt="image" src="https://github.com/user-attachments/assets/f43ab74a-c6d4-48b1-a95d-3d839e057de9" />
+
+3. Banoffee
+
+<img width="447" height="457" alt="image" src="https://github.com/user-attachments/assets/41cedb4d-fd4d-4ce1-a887-0188b52e22d0" />
+
+4. Carrot Cake
+
+<img width="451" height="471" alt="image" src="https://github.com/user-attachments/assets/a8911f52-f2fc-4eab-8d63-db383bd4db10" />
+
+5. Chocolate Cherry
+
+<img width="435" height="459" alt="image" src="https://github.com/user-attachments/assets/5869964b-6bbd-4037-8633-64cc4fa30460" />
+
+6. Chocolate Orange
+
+<img width="471" height="447" alt="image" src="https://github.com/user-attachments/assets/80db4330-1853-4e5b-87b6-3748de1da14e" />
+
+7. Coffee
+
+<img width="413" height="439" alt="image" src="https://github.com/user-attachments/assets/ad899bc6-33ca-4d01-94d6-46295a8e698f" />
+
+8. Fruit
+
+<img width="441" height="461" alt="image" src="https://github.com/user-attachments/assets/3734e2ec-f7dd-4a1a-91bb-edc61da3cc76" />
+
+9. Lemon Curd
+
+<img width="421" height="457" alt="image" src="https://github.com/user-attachments/assets/db6e7a70-3b7a-478d-ae71-0b73b0990db2" />
+
+10. Peach
+
+<img width="433" height="443" alt="image" src="https://github.com/user-attachments/assets/7ad0c511-4123-41bb-aea5-240d5011aa29" />
+
+11. Raspberry
+
+<img width="479" height="511" alt="image" src="https://github.com/user-attachments/assets/3a7b42af-6534-4d48-8e71-245bdb7726ed" />
+
+12. Red Velvet
+
+<img width="449" height="457" alt="image" src="https://github.com/user-attachments/assets/e4c99922-40b1-4696-bb0d-249eff8525bc" />
+
+13. Strawberry
+
+<img width="489" height="471" alt="image" src="https://github.com/user-attachments/assets/97424d4c-a1b7-4fc1-9731-a2c28422b2f1" />
+
+14. Vanilla
+
+<img width="377" height="445" alt="image" src="https://github.com/user-attachments/assets/de5bb2c0-086b-4303-8458-bcf42600c62a" />
+
+15. Victoria Sponge
+
+<img width="429" height="463" alt="image" src="https://github.com/user-attachments/assets/b811dad1-b8df-4cd0-b1f2-8783db2e685a" />
+
+### Cheesecake Mouse
+
+* Found in the Cake Canopy Biome.
+* Tame with Cake.
+* Breed with Candy Cane Sugar.
+
+<img width="413" height="307" alt="image" src="https://github.com/user-attachments/assets/f6276c4e-8250-4029-ae8b-25d0671617a0" />
+
+### Eclair Dog
+
+* Found in the Cake Canopy Biome.
+* Tame with Cake.
+* Breed with Candy Cane Sugar.
+
+<img width="469" height="349" alt="image" src="https://github.com/user-attachments/assets/49cb665e-51bd-4e04-9f9e-b1442c0c2505" />
+
+### Gingerbread Man
+
+* Found in the Cake Canopy Biome.
+* Tame with Cake.
+* Breed with Candy Cane Sugar.
+
+<img width="247" height="289" alt="image" src="https://github.com/user-attachments/assets/5af65488-4ea4-4cf5-bac9-3cd39d28862b" />
+
+### Squirroll
+
+* Found in the Cake Canopy Biome.
+* Tame with Cake.
+* Breed with Candy Cane Sugar.
+
+1. Cinnamon 
+
+<img width="291" height="255" alt="image" src="https://github.com/user-attachments/assets/fb293ed4-c2e6-49ce-a57a-09b2c1dc2f67" />
+
+2. Chocolate
+
+<img width="303" height="243" alt="image" src="https://github.com/user-attachments/assets/c41fe2f8-3a7b-44c0-a139-b2a6eb83adf7" />
+
+3. Strawberry
+
+<img width="273" height="283" alt="image" src="https://github.com/user-attachments/assets/e8099d2d-c11d-4ffe-8d86-e721193c24f4" />
+
 # Fruit Entities (Fruit Dimension)
 
 ## Ambient Fruit Entities
@@ -571,3 +726,62 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 14. White Chocolate
 
 <img width="493" height="677" alt="image" src="https://github.com/user-attachments/assets/98eb4bb8-6eda-48c6-b1b5-65eabbdcd1d1" />
+
+# Sweet Entities (Sweet Dimension)
+
+## Ambient Sweet Entities
+
+### Candyfloss Sheep
+
+* Drops either Pink Vanilla, Blue Raspberry, Lemon, Strawberry or Vanilla Candyfloss based on the Variant.
+* Found in the Candyfloss Clouds Biome
+
+1. Blue Raspberry
+
+<img width="545" height="469" alt="image" src="https://github.com/user-attachments/assets/689e2b8d-ec68-4632-83af-7b9b1ac19ba7" />
+
+2 Lemon
+
+<img width="473" height="377" alt="image" src="https://github.com/user-attachments/assets/98a0b8a8-9128-4711-ab8a-0f8c70595a55" />
+
+3. Pink Vanilla
+
+<img width="457" height="389" alt="image" src="https://github.com/user-attachments/assets/115ee913-a676-4607-a358-e74899593357" />
+
+4. Strawberry
+
+<img width="391" height="407" alt="image" src="https://github.com/user-attachments/assets/a1f11133-65d3-4ce7-bf2f-43e3a010e320" />
+
+5. Vanilla
+
+<img width="525" height="441" alt="image" src="https://github.com/user-attachments/assets/f78a77c3-eb5a-4533-a665-5993d74130e0" />
+
+### Chocolate Chicken
+
+* Drops Chocolate Eggs dependent on the Chicken Variant.
+* Found in the Chocolate Chase Biome.
+
+1. Dark Chocolate
+
+<img width="409" height="541" alt="image" src="https://github.com/user-attachments/assets/841195b7-c4ab-4334-8136-468294bcf0e5" />
+
+2. Milk Chocolate
+
+<img width="429" height="547" alt="image" src="https://github.com/user-attachments/assets/da0a401d-1cbe-4c7b-976a-505e31039cbc" />
+
+3. White Chocolate
+
+<img width="417" height="471" alt="image" src="https://github.com/user-attachments/assets/69d3efa1-4a52-4288-9507-a1c54e8af1bc" />
+
+### Chocolate Pigeon
+
+*Found in the Chocolate Chase Biome and in Chocolate Cities.
+
+<img width="817" height="627" alt="image" src="https://github.com/user-attachments/assets/36398148-5aa3-49c7-a0cc-c8bdbe81165f" />
+
+### Cola Bottle-Nose Dolphin
+
+* Drops Cola Bottle on death.
+* If in the Overworld, it will act like a Vanilla Dolphin and lead you to treasure, etc.
+
+<img width="775" height="461" alt="image" src="https://github.com/user-attachments/assets/56ac056b-5d52-4291-9196-f057348f893d" />
