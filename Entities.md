@@ -1,4 +1,4 @@
-There are currently **63 different Entities** for you to find. There are many more planned and being created. 
+There are currently **78 different Entities** for you to find. There are many more planned and being created. 
 
 Eventually, all Entities will have a type : **Sweet, Herb, Fruit, Cake, Ice Cream**.
 
