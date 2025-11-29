@@ -362,7 +362,7 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 
 * Tamed with a Candy Cane
 * Found in the Peppermint Plains Biome
-* Rideable - Sneak + Right Click to Sit/Stand. Right Click to ride, Shift to dismount.
+* Rideable - Sneak + Right Click to Sit/Stand. Right Click to Mount, Shift to Dismount.
 
 <img width="859" height="789" alt="image" src="https://github.com/user-attachments/assets/5fc11526-350b-4e28-ac7b-f31964a8f665" />
 
@@ -384,6 +384,7 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 
 * Tamed with a Candy Cane
 * Found in the Cinnamon Craig Biome
+* Rideable (Flyable) - Shift + Right Click to Sit/Stand. Right Click to Mount. Shift to Dismount. Jump to start Flying and to Ascend. Back Arrow Key to Descend quickly.
 
 <img width="565" height="785" alt="image" src="https://github.com/user-attachments/assets/81e23a1e-6f14-4dd3-aded-843dc20b46ed" />
 
@@ -887,3 +888,310 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 
 <img width="383" height="443" alt="image" src="https://github.com/user-attachments/assets/5c7ed73b-991a-4d51-9e4a-af417bdc62c6" />
 
+## Tameable Sweet Entities
+
+### Bonbonbini
+
+* Found in the Rainbow Ridge Biome.
+* Tamed with Pink Candyfloss.
+
+1. Apple
+
+<img width="289" height="285" alt="image" src="https://github.com/user-attachments/assets/9c569e4b-9d0a-4f2c-8cf4-fc5001781387" />
+
+2. Blackberry
+
+<img width="289" height="277" alt="image" src="https://github.com/user-attachments/assets/e23f542a-f08e-4c2a-9b0f-4bf742520287" />
+
+3. Blueberry
+
+<img width="287" height="275" alt="image" src="https://github.com/user-attachments/assets/1376a6cb-0b7a-43de-8c07-5c8727f8fd59" />
+
+4. Lemon
+
+<img width="275" height="285" alt="image" src="https://github.com/user-attachments/assets/f5b1ca33-7b8b-4703-983e-2f6a6a8ede39" />
+
+5. Orange
+
+<img width="249" height="275" alt="image" src="https://github.com/user-attachments/assets/b57e2d45-ae92-4d8d-9632-7b9eaa9a8659" />
+
+6. Raspberry
+
+<img width="301" height="293" alt="image" src="https://github.com/user-attachments/assets/c06aef49-865a-438d-b66b-b79b8f985606" />
+
+7. Strawberry
+
+<img width="283" height="261" alt="image" src="https://github.com/user-attachments/assets/39317efc-db5a-4cb5-8925-04444f8e15b1" />
+
+8. Toffee
+
+<img width="279" height="287" alt="image" src="https://github.com/user-attachments/assets/88d7f9a5-73a2-457f-aca1-3c2655738e60" />
+
+### Candyfloss Lion
+
+* Found in the Candyfloss Clouds Biome.
+* Tamed with Pink Candyfloss.
+
+1. Blue Raspberry
+
+<img width="545" height="419" alt="image" src="https://github.com/user-attachments/assets/62cd3076-0ad7-4daa-b01e-b47af673aa68" />
+
+2. Lemon
+
+<img width="523" height="433" alt="image" src="https://github.com/user-attachments/assets/abfc3333-ccfd-435f-8d21-dddccdf1656b" />
+
+3. Pink Vanilla
+
+<img width="533" height="461" alt="image" src="https://github.com/user-attachments/assets/f8d5c750-9a59-408a-8bfd-1513a395830c" />
+
+4. Strawberry
+
+<img width="479" height="393" alt="image" src="https://github.com/user-attachments/assets/b71884a7-cbf6-4a16-80f9-2c00ab63faf9" />
+
+5. Vanilla
+
+<img width="523" height="507" alt="image" src="https://github.com/user-attachments/assets/44d026c8-681f-4eb4-8340-48fe07e2d31c" />
+
+### Choccoon
+
+* Found in the Chocolate Chase Biome.
+* Tamed with Pink Candyfloss.
+
+<img width="605" height="409" alt="image" src="https://github.com/user-attachments/assets/83875cc7-1589-4972-a1e1-2673923515d9" />
+
+### Chocolate Penguin
+
+* Found in the Chocolate Chase Biome.
+* Tamed with Pink Candyfloss.
+
+1. Dark Chocolate 
+
+<img width="325" height="493" alt="image" src="https://github.com/user-attachments/assets/fc1e3b91-574d-421c-9e6a-a68324dcd15e" />
+
+2. Milk Chocolate
+
+<img width="437" height="505" alt="image" src="https://github.com/user-attachments/assets/b7abb8c8-486c-46be-9af3-f717abd4ba27" />
+
+3. White Chocolate
+
+<img width="389" height="427" alt="image" src="https://github.com/user-attachments/assets/e4aaeb5f-3145-4c21-97be-1a804532d95c" />
+
+### Chocolate Reindeer
+
+* Probably my favourite.
+* Found in the Chocolate Chase Biome as well as the Chocolate Stable Structure.
+* Tamed with a Milk Chocolate Egg.
+* Rideable - Sneak + Right Click to Sit/Stand. Right Click to Mount, Shift to Dismount.
+
+<img width="479" height="657" alt="image" src="https://github.com/user-attachments/assets/835b1a9f-8fde-46a8-89b9-7b84cb5140a0" />
+
+### Gummy Bear
+
+* Found in the Rainbow Ridge Biome.
+* Tamed with Pink Candyfloss.
+* They do the Naruto run.
+
+1. Apple
+
+<img width="253" height="329" alt="image" src="https://github.com/user-attachments/assets/3f1e1253-fd08-45b6-9876-56e218b3b4f4" />
+
+2. Blackberry
+
+<img width="243" height="289" alt="image" src="https://github.com/user-attachments/assets/a0e16876-8284-4741-a556-5803462db11e" />
+
+3. Blueberry
+
+<img width="245" height="297" alt="image" src="https://github.com/user-attachments/assets/05d52d92-ec4f-43d8-abaf-d7d17a5adf41" />
+
+4. Cherry
+
+<img width="249" height="309" alt="image" src="https://github.com/user-attachments/assets/f8e39a9d-c49a-444f-9c98-8c83f6f15264" />
+
+5. Cola
+
+<img width="257" height="315" alt="image" src="https://github.com/user-attachments/assets/0c90b717-c9ab-4186-a06d-3758bb5ad756" />
+
+6. Lemon
+
+<img width="269" height="299" alt="image" src="https://github.com/user-attachments/assets/65fb0187-5b0e-43fb-b22e-3ba736ac5397" />
+
+7. Lime
+
+<img width="249" height="307" alt="image" src="https://github.com/user-attachments/assets/50762d42-bc7b-4c9a-bddd-e7f4e518c704" />
+
+8. Mango
+
+<img width="247" height="297" alt="image" src="https://github.com/user-attachments/assets/29b1317e-ff36-41a8-9746-ea0eea2d69ac" />
+
+9. Orange
+
+<img width="245" height="277" alt="image" src="https://github.com/user-attachments/assets/6967ae9f-278f-47ad-8c4c-f6e557c2db4f" />
+
+10. Peach
+
+<img width="227" height="299" alt="image" src="https://github.com/user-attachments/assets/fef156e1-c8c4-4ef0-a8a6-39af60f9841d" />
+
+11. Pineapple
+
+<img width="229" height="297" alt="image" src="https://github.com/user-attachments/assets/bed68f18-9471-42e5-8df4-5c2e7449e92b" />
+
+12. Raspberry
+
+<img width="229" height="301" alt="image" src="https://github.com/user-attachments/assets/d527d37b-abb2-4786-8adc-3378090cfaf4" />
+
+13. Strawberry
+
+<img width="203" height="299" alt="image" src="https://github.com/user-attachments/assets/41b19949-3805-463a-b1ba-bf0f44187504" />
+
+### Jelly Baby
+
+* Found in the Rainbow Ridge Biome.
+* Tamed with Pink Candyfloss.
+
+1. Apple
+
+<img width="205" height="279" alt="image" src="https://github.com/user-attachments/assets/de4536c5-ab93-4db0-9eea-ae49aefa19ed" />
+
+2. Blackberry
+
+<img width="243" height="267" alt="image" src="https://github.com/user-attachments/assets/f0b160ec-7425-4546-9d2b-c82b73f27342" />
+
+3. Blueberry
+
+<img width="237" height="257" alt="image" src="https://github.com/user-attachments/assets/ab6f429d-b59f-4c9e-8374-0c240aee2bf6" />
+
+4. Lemon
+
+<img width="209" height="269" alt="image" src="https://github.com/user-attachments/assets/a111473c-3392-432f-8b70-cd5d45633809" />
+
+5. Mango
+
+<img width="209" height="263" alt="image" src="https://github.com/user-attachments/assets/7a21810a-24b5-44dc-ac60-502774a6e634" />
+
+6. Orange
+
+<img width="193" height="251" alt="image" src="https://github.com/user-attachments/assets/cb9cc8be-dfb1-4eea-a507-7bcc7f14428e" />
+
+7. Peach
+
+<img width="243" height="267" alt="image" src="https://github.com/user-attachments/assets/06ca872f-fff5-4d82-a970-e659d2b3b30d" />
+
+8. Pineapple
+
+<img width="223" height="281" alt="image" src="https://github.com/user-attachments/assets/3b7173fd-c361-4661-b836-780cd885da8b" />
+
+9. Raspberry
+
+<img width="213" height="273" alt="image" src="https://github.com/user-attachments/assets/1305a799-19ec-41b9-bfa2-a8d7c8b70127" />
+
+10. Strawberry
+
+<img width="187" height="265" alt="image" src="https://github.com/user-attachments/assets/a7159f45-608b-4c1e-a9d4-073ea699cb5f" />
+
+### Rainbow Strip Pegasus
+
+* Found in the Rainbow Ridge Biome.
+* Tamed with a Rainbow Strip.
+* Rideable (Flyable) - Shift + Right Click to Sit/Stand. Right Click to Mount. Shift to Dismount. Jump to start Flying and to Ascend. Back Arrow Key to Descend quickly.
+
+1. Red Eyes
+
+<img width="749" height="689" alt="image" src="https://github.com/user-attachments/assets/c0c7a49e-e985-435a-8222-88202c52d241" />
+
+2. Blue Eyes
+
+<img width="811" height="605" alt="image" src="https://github.com/user-attachments/assets/dc3db15e-a714-41d0-8d4c-acecc19f7209" />
+
+3. Yellow Eyes
+
+<img width="719" height="667" alt="image" src="https://github.com/user-attachments/assets/bec8d371-ccf0-402b-9ea7-c008b3de0013" />
+
+4. Green Eyes
+
+<img width="685" height="447" alt="image" src="https://github.com/user-attachments/assets/5798eab7-92c3-4fdd-8e38-d1db8afa0600" />
+
+5. Orange Eyes
+
+<img width="1149" height="677" alt="image" src="https://github.com/user-attachments/assets/697a02b6-7c85-4fa0-bf68-8cb7af27942a" />
+
+### Rainbow Strip Phoenix
+
+* Found in the Rainbow Ridge Biome.
+* Tamed with a Rainbow Strip.
+
+<img width="923" height="465" alt="image" src="https://github.com/user-attachments/assets/1c6ff463-f88b-4d3b-ae0e-ed819400b499" />
+
+### Rainbow Strip Unicorn
+
+* Found in the Rainbow Ridge Biome.
+* Tamed with a Rainbow Strip.
+* Rideable - Sneak + Right Click to Sit/Stand. Right Click to Mount, Shift to Dismount.
+
+1. Blue Eyes
+
+<img width="661" height="679" alt="image" src="https://github.com/user-attachments/assets/c5e78f3f-4a8a-4df4-8482-1b12bf1ac529" />
+
+2. Red Eyes
+
+<img width="653" height="711" alt="image" src="https://github.com/user-attachments/assets/23bd7266-55a4-48e1-be4a-9e11291f1251" />
+
+3. Yellow Eyes
+
+<img width="849" height="829" alt="image" src="https://github.com/user-attachments/assets/4fcd0fea-6a1a-4de5-b191-8d26312c3986" />
+
+4. Green Eyes
+
+<img width="679" height="669" alt="image" src="https://github.com/user-attachments/assets/35241124-5189-4f45-b123-95ed3bdf2c32" />
+
+5. Orange Eyes
+
+<img width="715" height="593" alt="image" src="https://github.com/user-attachments/assets/62ba3225-35e1-4f28-9ba7-f9b4c840cd70" />
+
+### Sugarglider
+
+* Found in the Rainbow Ridge Biome.
+* Tamed with Pink Candyfloss
+
+<img width="363" height="303" alt="image" src="https://github.com/user-attachments/assets/d6f4227f-35d1-4ddf-8321-f19f85404734" />
+
+### Treat Toad
+
+* I haven't built them a home yet, so in order to see them in all their glory, you will have to spawn them in.
+
+1. Milk Chocolate
+
+<img width="417" height="323" alt="image" src="https://github.com/user-attachments/assets/7096180f-1789-474b-a4f2-380bbe960966" />
+
+2. Honey
+
+<img width="381" height="369" alt="image" src="https://github.com/user-attachments/assets/4d356b9d-fe60-4460-8453-c243278ff395" />
+
+3. Toffee
+
+<img width="391" height="355" alt="image" src="https://github.com/user-attachments/assets/ae1c28fc-e6e1-4692-9008-46c8561f0936" />
+
+4. White Chocolate
+
+<img width="387" height="311" alt="image" src="https://github.com/user-attachments/assets/873afac4-46cd-41c1-b44f-3c3a52361333" />
+
+## Hostile Sweet Entities
+
+### Lace Spider
+
+* Has a 10% chance to drop a Candy Cane Essence Shard (for now).
+* Found in the Candyfloss Clouds, Chocolate Chase and Rainbow Ridge Biomes at night.
+
+1. Strawberry
+
+<img width="587" height="399" alt="image" src="https://github.com/user-attachments/assets/799e7d52-898a-4adf-94b9-20fb004f25b8" />
+
+2. Cola
+
+<img width="603" height="401" alt="image" src="https://github.com/user-attachments/assets/b528200a-3831-43dc-a137-3139dece8aa3" />
+
+### Sugar Wrapped Mummy
+
+* Has a 10% chance to drop a Candy Cane Essence Shard (for now).
+* Found in the Candyfloss Clouds, Chocolate Chase and Rainbow Ridge Biomes at night.
+
+<img width="489" height="617" alt="image" src="https://github.com/user-attachments/assets/afc149df-1d18-4f69-b3fe-ccd23b3cd9c9" />
