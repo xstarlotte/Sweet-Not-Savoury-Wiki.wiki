@@ -165,6 +165,12 @@ For now, only Herb and Sweet Entity types have custom AI. Tameable Herb types ar
 
 ## Ambient Fruit Entities
 
+### Batnana
+
+* Currently does not spawn.
+
+<img width="331" height="267" alt="image" src="https://github.com/user-attachments/assets/ee36070f-3e09-4cc1-a3fe-5bf46681b131" />
+
 ### Blackboarry
 
 * Drops Gummy Blackberries every now and again. 
@@ -343,6 +349,13 @@ For now, only Herb and Sweet Entity types have custom AI. Tameable Herb types ar
 ## Tameable Herb Entities
 
 Herb Entities lifesteal for both you and them when they attack. This effect is not stackable, but the effect is refreshable.
+
+### Badger
+
+* Tamed with a Candy Cane.
+* Found in the Peppermint Plains Biome.
+
+<img width="367" height="271" alt="image" src="https://github.com/user-attachments/assets/34540a21-9fa3-4cfb-9c03-17a9eb8579f4" />
 
 ### Candy Cane Cat
 
@@ -927,6 +940,43 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 
 <img width="279" height="287" alt="image" src="https://github.com/user-attachments/assets/88d7f9a5-73a2-457f-aca1-3c2655738e60" />
 
+### Bonbonboar
+
+* Found in the Rainbow Ridge Biome.
+* Tamed with Pink Candyfloss.
+
+1. Apple
+
+<img width="331" height="261" alt="image" src="https://github.com/user-attachments/assets/ddb7f3ff-c15a-4563-9d06-3d698b8b675e" />
+
+2. Blackberry
+
+<img width="277" height="229" alt="image" src="https://github.com/user-attachments/assets/13668a9f-9114-4dce-bb31-e3a101bdc464" />
+
+3. Blueberry
+
+<img width="275" height="243" alt="image" src="https://github.com/user-attachments/assets/3a647b9f-2634-4983-80db-c440016b3948" />
+
+4. Lemon
+
+<img width="299" height="269" alt="image" src="https://github.com/user-attachments/assets/f334a82a-45f9-4672-b238-ad983943c4d0" />
+
+5. Orange
+
+<img width="251" height="219" alt="image" src="https://github.com/user-attachments/assets/7c8a7dfc-5f79-4c54-bbb7-ba9f201cb8a7" />
+
+6. Raspberry
+
+<img width="269" height="205" alt="image" src="https://github.com/user-attachments/assets/b3f910c8-e507-4a72-8c42-27e630274078" />
+
+7. Strawberry
+
+<img width="259" height="225" alt="image" src="https://github.com/user-attachments/assets/e31a4ef7-e373-4689-8c44-20777d529f4e" />
+
+8. Toffee
+
+<img width="281" height="253" alt="image" src="https://github.com/user-attachments/assets/0bf5afc8-a685-44ac-b553-f0daf2eff889" />
+
 ### Candyfloss Lion
 
 * Found in the Candyfloss Clouds Biome.
@@ -958,6 +1008,20 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 * Tamed with Pink Candyfloss.
 
 <img width="605" height="409" alt="image" src="https://github.com/user-attachments/assets/83875cc7-1589-4972-a1e1-2673923515d9" />
+
+### Chocohog
+
+* Found in the Chocolate Chase Biome.
+* Tamed with Pink Candyfloss.
+
+<img width="225" height="213" alt="image" src="https://github.com/user-attachments/assets/02fa8ab5-c5d2-4fd9-aa38-3cfe17f3aac7" />
+
+### Chocman
+
+* Found in the Chocolate Chase Biome.
+* Tamed with Pink Candyfloss.
+
+<img width="575" height="641" alt="image" src="https://github.com/user-attachments/assets/4768be64-d860-46e1-a8db-5228c38ef2c3" />
 
 ### Chocolate Penguin
 
@@ -1042,6 +1106,12 @@ Herb Entities lifesteal for both you and them when they attack. This effect is n
 13. Strawberry
 
 <img width="203" height="299" alt="image" src="https://github.com/user-attachments/assets/41b19949-3805-463a-b1ba-bf0f44187504" />
+
+### Honey Badger
+
+* Currently does not spawn.
+
+<img width="349" height="269" alt="image" src="https://github.com/user-attachments/assets/ecfe7d4c-d157-4cb1-9947-c8c1c96e3cc0" />
 
 ### Jelly Baby
 
